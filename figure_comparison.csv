@@ -1,0 +1,6 @@
+panel,batch,n_rows,file_mean,published_bar,file_mean_plus_sd,published_upper_cap,bar_agrees,cap_agrees
+1E,I,20,9.900,9.91,12.390,12.38,True,True
+1E,II,20,10.550,10.55,12.762,12.75,True,True
+1E,III,20,10.450,10.46,12.931,12.92,True,True
+1E,IV,20,12.150,12.16,14.540,14.53,True,True
+1E,V,20,13.100,13.10,15.773,15.77,True,True
